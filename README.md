@@ -13,14 +13,6 @@ A responsive food delivery frontend built with React. This was my first React pr
 ## Tech Stack
 React, JavaScript, HTML, CSS, [React Router, Context API, Vite, etc.]
 
-## Screenshots
-| Home | Menu | Cart |
-|------|------|------|
-| ![Home](screenshots/home.png) | ![Menu](screenshots/menu.png) | ![Cart](screenshots/cart.png) |
-
-## Live Demo
-[Add your Vercel/Netlify link here]
-
 ## Getting Started
 1. Clone the repo:
    `git clone https://github.com/Pothanallu/Food-Delivery-Project.git`
